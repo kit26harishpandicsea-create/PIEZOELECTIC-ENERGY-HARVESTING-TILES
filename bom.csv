@@ -1,0 +1,15 @@
+Item,Description,Quantity,Approx Cost (INR),Notes
+1,Piezoelectric disc 27-35 mm (brass buzzer element),10,100,Quantity can be 6-20 depending on shoe size
+2,Schottky diode 1N5819,4,10,Low forward voltage for rectification
+3,Capacitor 470 uF 16 V electrolytic,1,5,Energy storage; 100-1000 uF also works
+4,LED 5 mm (any colour),5,10,Visual indicator of harvested energy
+5,Resistor 1 MOhm 1/4 W,1,2,Test load for voltage measurement
+6,Resistor 330 Ohm 1/4 W,1,2,LED current limiting
+7,Insulated flexible wire (thin),2 m,30,Stranded wire preferred for bending
+8,Foam sheet 2-3 mm,1,20,Cushioning inside the insole
+9,Acrylic or thin plastic plate,2,30,Force-distribution plates above and below the discs
+10,Small rubber bumps or adhesive pads,10,15,Concentrate force on each disc
+11,Insole or old shoe,1,0,Mounting platform
+12,Heat-shrink tubing or insulating tape,1,10,Protect joints from sweat
+13,Perforated board or small PCB,1,20,Rectifier and capacitor circuit
+14,(Optional) LTC3588-1 energy harvesting IC,1,500,Better efficiency than diode bridge
